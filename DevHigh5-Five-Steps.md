@@ -26,6 +26,7 @@ We encourage open development and collaboration using Github.com and
 personal repositories. The use of Github repos helps emphasize good 
 coding, establishing the baseline for how to maintain published code 
 moving forward, and ensure the contents of a project are not sensitive ahead of time.
+
 “If it’s not on Github, it doesn’t exist.” – The general consensus among 
 open-source developers and the modern software industry.
 Prior to submitting a request to EMCCODE, the project should be published 
@@ -38,6 +39,7 @@ instructions to get the code up and running are simple, concise, and
 accurate. If relevant there should also be documentation that helps 
 someone take advantage of the code outside of prescribed situations 
 included as examples.
+
 “If documentation isn’t in markdown, I’m worried.” – A startup developer
 Is the documentation in Markdown format?  Is it organized in a meaningful 
 way? Is there a problem statement, expectations of code usage, 
@@ -52,6 +54,7 @@ CODE. Having the code successfully used already is a big plus in terms of
 ensuring this step is satisfied.  If code is continually being updated during a 
 testing period, ensure branching is being used or the latest commit is the 
 desired test candidate.
+
 How many people have tested the code? Is it being used on a continuous 
 basis? Have you received any feedback from the users? How long as the 
 code been published? Does the code pose any risks to a customer?
@@ -59,9 +62,10 @@ code been published? Does the code pose any risks to a customer?
 ## Step 4 – Verify EMC Requirements
 Code that is hosted or linked to/from the EMC CODE site may be viewed by 
 some and materialize as supported in some ways. It is important that there is a support statement that speaks to a community driven process - the EMC CODE Google-Groups page or #emccode on freenode - and lack of formal (EMC Corporate) service level agreements (SLAs). Although there are no SLAs, the community does expect involvement from code authors so you must be willing to answer questions about your code.
+
 [IMPORTANT] Code that is published publicly specifically relating to EMC products must not contain the usage of non-public interfaces or things that can create supportability problems for those using the code. If there are concerns here, they must be clearly documented and may require EMC Legal review.
 
-## Step 5 – Publish to EMC CODE*
+## Step 5 – Publish to EMC CODE
 The last step is to get the code published to the EMC CODE Github site. There are three options in this stage.
 
 1. For projects that will be controlled by the EMC CODE team, the existing repo should be cloned and re-initialized.
