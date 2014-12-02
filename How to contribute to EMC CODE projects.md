@@ -29,7 +29,7 @@ moving forward, and ensure the contents of a project are not sensitive ahead of 
 *“If it’s not on Github, it doesn’t exist.” – The general consensus among 
 open-source developers and the modern software industry.*
 
-Prior to submitting a request to EMCCODE, the project should be published 
+Prior to submitting a request to EMC CODE, the project should be published 
 to Github via a personal account/repo.
 
 ### Stage 2 – Documentation
