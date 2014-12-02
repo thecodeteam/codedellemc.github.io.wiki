@@ -12,7 +12,7 @@ EMC CODE is interested in anyone (EMC'ers, EMC Partners or any developers in ope
  
 How can you contribute?
 -----------------------
-The process involves just 5 simple steps, with expanded details provided here.
+The process involves just 5 simple steps, with expanded details provided [here](https://github.com/emccode/emccode.github.io/wiki/How-to-contribute-to-EMC-CODE-projects).
 
 1. Open Development
 2. Documentation
@@ -22,31 +22,31 @@ The process involves just 5 simple steps, with expanded details provided here.
  
 Has anyone contributed yet?
 ---------------------------
-Yes, as the program has been in beta, we've identified several projects from Internal EMC'ers that have completed the 5-step process and been published on the EMC CODE page on Github.  As the program goes GA, we expect the list of projects to grow exponentially. Just click on the #DevHigh5 tag on the page to see all the projects.
+Yes, as the program has been in beta we've identified several projects from Internal EMC'ers that have completed the 5-step process and been published on the EMC CODE page on Github.  As the program goes GA, we expect the list of projects to grow exponentially. Just click on the #DevHigh5 tag on the page to see all the projects.
  
 What's in it for contributors?
 ------------------------------
-There are lots of great reasons to contribute.
-The personal satisfaction of developing software that can help solve problems.
-Recognition by the community for your contributions.
-Engagement with other community members to solve other challenges and learn new technologies.
-Recognition by the EMC CODE team for your contributions – some cool EMC CODE swag, "EMC CODER" badge for your site, possibly included in EMC Digital Media activities
-Potentially helping EMC customers and partners by augmenting the EMC technologies they deploy and operate
+There are lots of great reasons to contribute:
+- The personal satisfaction of developing software that can help solve problems.
+- Recognition by the community for your contributions.
+- Engagement with other community members to solve other challenges and learn new technologies.
+- Recognition by the EMC CODE team for your contributions – some cool EMC CODE swag, "EMC CODER" badge for your site, possibly included in EMC Digital Media activities
+- Potentially helping EMC customers and partners by augmenting the EMC technologies they deploy and operate
  
 Who supports the projects?
 --------------------------
-Like with most open-source projects, they are community supported. Active support via the contributors and community has proven to create more robust software over time. At some point in the future, there may be formal support from EMC-II Corporation, but that is currently not available.
+Like with most open-source projects, they are community supported. Active support via the contributors and community has proven to create more robust software over time. At some point in the future there may be formal support from EMC-II Corporation, but that is currently not available.
 
 What if I'm not a developer or my coding skills aren't great?
 -------------------------------------------------------------
-Not a problem. While we believe that growing those coding skills will help your career, there are other ways to help the program: 
+Not a problem. While we believe that growing those coding skills will help your career, there are other ways to help the program:
 
 - Try out the code/tools/scripts/samples – feedback is valuable. Use it as a reason to experiment with learning about Git and Github. 
-- Make a video of you using the code – great way to share your knowledge with a broad audience. Send the link in a tweet to @emccode. 
-- Write a blog about your experience with things on EMC CODE. Send the link in a tweet to @emccode. 
-- Include something about EMC CODE in a presentation to a customer or partner. Get them excited about the opportunities to contribute. 
-- Tell a friend about EMC CODE, or follow @emccode so you can keep up with what's new.
+- Make a video of you using the code – great way to share your knowledge with a broad audience. Send the link in a tweet to [@emccode](https://twitter.com/emccode). 
+- Write a blog about your experience with things on EMC CODE. Send the link in a tweet to [@emccode](https://twitter.com/emccode). 
+- Include something about EMC CODE in a presentation to get people excited about the opportunities to contribute. 
+- Tell a friend about EMC CODE, and follow [@emccode](https://twitter.com/emccode) so you can keep up with what's new.
  
 How can I ask questions or get more details?
 --------------------------------------------
-All the links you need are included on the EMC CODE GitHub page, or you can always send an email to emccode@emc.com.
+All the links you need are included on the [EMC CODE GitHub page](emccode.github.io), or you can always send an email to emccode@emc.com.
