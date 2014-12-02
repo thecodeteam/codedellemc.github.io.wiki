@@ -62,7 +62,7 @@ code been published? Does the code pose any risks to a customer?
 
 ### Step 4 – Verify EMC Requirements
 Code that is hosted or linked to/from the EMC CODE site may be viewed by 
-some and materialize as supported in some ways. It is important that there is a support statement that speaks to a community driven process - the EMC CODE Google-Groups page or #emccode on freenode - and lack of formal (EMC Corporate) service level agreements (SLAs). Although there are no SLAs, the community does expect involvement from code authors so you must be willing to answer questions about your code.
+some and materialize as supported in some ways. It is important that there is a support statement that speaks to a community driven process - the [EMC CODE Google-Groups](https://groups.google.com/forum/#!categories/emccode-users) page or [#emccode on freenode](http://webchat.freenode.net/?channels=emccode) - and lack of formal (EMC Corporate) service level agreements (SLAs). Although there are no SLAs, the community does expect involvement from code authors so you must be willing to answer questions about your code.
 
 **[IMPORTANT]** Code that is published publicly specifically relating to EMC products must not contain the usage of non-public interfaces or things that can create supportability problems for those using the code. If there are concerns here, they must be clearly documented and may require EMC Legal review.
 
