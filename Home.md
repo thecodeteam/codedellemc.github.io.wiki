@@ -1,5 +1,3 @@
-Welcome to EMC CODE!
-
 Want to learn how to contribute to EMC CODE?
 
 [Read about the DevHigh5 program](https://github.com/emccode/emccode.github.io/wiki/DevHigh5-Program-Overview-and-FAQ)
