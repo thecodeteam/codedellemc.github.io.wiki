@@ -36,6 +36,16 @@ Potentially helping EMC customers and partners by augmenting the EMC technologie
 Who supports the projects?
 --------------------------
 Like with most open-source projects, they are community supported. Active support via the contributors and community has proven to create more robust software over time. At some point in the future, there may be formal support from EMC-II Corporation, but that is currently not available.
+
+What if I'm not a developer or my coding skills aren't great?
+-------------------------------------------------------------
+Not a problem. While we believe that growing those coding skills will help your career, there are other ways to help the program: 
+
+- Try out the code/tools/scripts/samples – feedback is valuable. Use it as a reason to experiment with learning about Git and Github. 
+- Make a video of you using the code – great way to share your knowledge with a broad audience. Send the link in a tweet to @emccode. 
+- Write a blog about your experience with things on EMC CODE. Send the link in a tweet to @emccode. 
+- Include something about EMC CODE in a presentation to a customer or partner. Get them excited about the opportunities to contribute. 
+- Tell a friend about EMC CODE, or follow @emccode so you can keep up with what's new.
  
 How can I ask questions or get more details?
 --------------------------------------------
