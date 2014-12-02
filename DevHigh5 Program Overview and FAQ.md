@@ -12,7 +12,7 @@ EMC CODE is interested in anyone (EMC'ers, EMC Partners or any developers in ope
  
 How can you contribute?
 -----------------------
-The process involves just 5 simple steps, with expanded details provided in the attached PDF:
+The process involves just 5 simple steps, with expanded details provided here.
 
 1. Open Development
 2. Documentation
