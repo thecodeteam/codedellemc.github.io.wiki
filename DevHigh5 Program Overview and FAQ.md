@@ -49,4 +49,4 @@ Not a problem. While we believe that growing those coding skills will help your 
  
 How can I ask questions or get more details?
 --------------------------------------------
-All the links you need are included on the [EMC CODE GitHub page](emccode.github.io), or you can always send an email to emccode@emc.com.
+All the links you need are included on the [EMC CODE GitHub page](https://emccode.github.io), or you can always send an email to emccode@emc.com.
