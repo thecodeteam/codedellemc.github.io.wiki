@@ -1,4 +1,4 @@
-Welcome to the emccode.github.io wiki!
+Welcome to EMC CODE!
 
 Want to learn how to contribute to EMC CODE?
 
