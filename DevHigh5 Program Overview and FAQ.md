@@ -41,7 +41,7 @@ What if I'm not a developer or my coding skills aren't great?
 -------------------------------------------------------------
 Not a problem. While we believe that growing those coding skills will help your career, there are other ways to help the program:
 
-- Try out the code/tools/scripts/samples – feedback is valuable. Use it as a reason to experiment with learning about Git and Github. 
+- Try out the code/tools/scripts/samples – feedback is valuable. Use it as a reason to experiment with [learning about Git and Github](https://try.github.io/levels/1/challenges/1). 
 - Make a video of you using the code – great way to share your knowledge with a broad audience. Send the link in a tweet to [@emccode](https://twitter.com/emccode). 
 - Write a blog about your experience with things on EMC CODE. Send the link in a tweet to [@emccode](https://twitter.com/emccode). 
 - Include something about EMC CODE in a presentation to get people excited about the opportunities to contribute. 
