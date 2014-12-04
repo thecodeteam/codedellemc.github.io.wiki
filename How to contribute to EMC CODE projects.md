@@ -48,7 +48,7 @@ requirements, dependencies, install instructions, and examples in place? Is
 there recognition/first contributors, references to other code, licensing and 
 support statements in place?
 
-All projects must have a valid OSS Licensing model. In many cases, Apache 2 will be the most appropriate [see example here](http://choosealicense.com/), but feel free to ask the EMC CODE team if you have any questions.
+All projects must have a valid OSS licensing model. In many cases, Apache 2 will be the most appropriate [see example here](http://choosealicense.com/), but feel free to ask the EMC CODE team if you have any questions.
 
 ### Step 3 – Open Testing
 It will be important to ensure that the code has been tested against many 
