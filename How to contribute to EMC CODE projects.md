@@ -32,7 +32,7 @@ open-source developers and the modern software industry.*
 Prior to submitting a request to EMC CODE, the project should be published 
 to Github via a personal account/repo.
 
-### Stage 2 – Documentation
+### Stage 2 – Documentation & licensing
 It is important to ensure a repo has proper documentation to describe the 
 work and make it as useful as possible. There is an expectation that the 
 instructions to get the code up and running are simple, concise, and 
@@ -47,6 +47,8 @@ way? Is there a problem statement, expectations of code usage,
 requirements, dependencies, install instructions, and examples in place? Is 
 there recognition/first contributors, references to other code, licensing and 
 support statements in place?
+
+All projects must have a valid OSS Licensing model. In many cases, Apache 2 will be the most appropriate [see example here](http://choosealicense.com/), but feel free to ask the EMC CODE team if you have any questions.
 
 ### Step 3 – Open Testing
 It will be important to ensure that the code has been tested against many 
