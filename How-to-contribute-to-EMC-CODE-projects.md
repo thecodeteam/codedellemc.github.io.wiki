@@ -48,6 +48,8 @@ requirements, dependencies, install instructions, and examples in place? Is
 there recognition/first contributors, references to other code, licensing and 
 support statements in place?
 
+Please use [Sample README.md](https://github.com/emccode/emccode.github.io/wiki/Sample-README.md) as a skeleton for your project.
+
 All projects must have a valid OSS licensing model. In many cases, Apache 2 will be the most appropriate, [see example here](https://github.com/emccode/vagrantspice/blob/master/LICENSE) and [more info on licenses here](http://choosealicense.com/), but feel free to ask the EMC CODE team if you have any questions.
 
 ### Step 3 – Open Testing
