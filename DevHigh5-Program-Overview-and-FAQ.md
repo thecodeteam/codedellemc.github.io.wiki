@@ -1,6 +1,6 @@
 Overview:
--------
-DevHigh5 is a program from EMC CODE to recognize both Internal (EMC'ers) and External developers that want to contribute code and projects that can help the broader communities to better use modern technology with EMC technology. The program is intended to recognize contributors, and make the process of contributing simple.
+---------
+DevHigh5 is a program from EMC CODE(tm) to recognize both Internal (EMC'ers) and External developers that want to contribute code and projects that can help the broader communities to better use modern technology with EMC technology. The program is intended to recognize contributors, and make the process of contributing simple.
  
 Why is EMC doing this?
 ----------------------
@@ -18,11 +18,11 @@ The process involves just 5 simple steps, with expanded details provided [here](
 2. Documentation
 3. Open Testing
 4. Verify EMC Requirements
-5. Deploy to EMC {code} on GitHub
+5. Deploy to EMC CODE on GitHub
  
 Has anyone contributed yet?
 ---------------------------
-Yes, as the program has been in beta we've identified several projects from Internal EMC'ers that have completed the 5-step process and been published on the EMC CODE page on Github.  As the program goes GA, we expect the list of projects to grow exponentially. Just click on the #DevHigh5 tag on the page to see all the projects.
+Yes, a number of projects have been contributed by EMC employees and external developers. Just click on the #DevHigh5 tag on the [EMC CODE Github](http://emccode.github.io) page to see all the projects.
  
 What's in it for contributors?
 ------------------------------
@@ -30,12 +30,12 @@ There are lots of great reasons to contribute:
 - The personal satisfaction of developing software that can help solve problems.
 - Recognition by the community for your contributions.
 - Engagement with other community members to solve other challenges and learn new technologies.
-- Recognition by the EMC CODE team for your contributions – some cool EMC CODE swag, "EMC CODER" badge for your site, possibly included in EMC Digital Media activities
+- Recognition by the EMC CODE team for your contributions – some cool EMC CODE swag, possibly included in EMC Digital Media activities
 - Potentially helping EMC customers and partners by augmenting the EMC technologies they deploy and operate
  
 Who supports the projects?
 --------------------------
-Like with most open-source projects, they are community supported. Active support via the contributors and community has proven to create more robust software over time. At some point in the future there may be formal support from EMC-II Corporation, but that is currently not available.
+Like with most open-source projects, they are community supported. Active support via the contributors and community has proven to create more robust software over time. 
 
 What if I'm not a developer or my coding skills aren't great?
 -------------------------------------------------------------
