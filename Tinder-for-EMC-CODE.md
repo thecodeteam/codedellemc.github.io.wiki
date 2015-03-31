@@ -2,7 +2,7 @@ Date: April 1, 2015
 
 * Tired of the meetup scene? 
 * Frustrated with so many choices that don't quite align to your interests? 
-* Just not sure if you're read to make a commitment to that special "one"? 
+* Just not sure if you're ready to make a commitment to that special "one"? 
 
 Now you're in luck! EMC {code} has made browsing potential open source projects as easy as using Tinder and swiping left or right. With the simple, easy to navigate tools provided on the [EMC {code} homepage](http://emccode.github.io) - both the slider bar AND the tagging hierarchy, you can find an April-to-June acquaintance, or a lifelong passion. And it works on a laptop or mobile device, in case you want to keep some secrets from your co-workers.
 
