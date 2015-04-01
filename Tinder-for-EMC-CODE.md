@@ -20,3 +20,8 @@ Here's just a few of the hottest profiles from this month:
 ![](https://github.com/emccode/emccode.github.io/blob/master/images/items/vagrantspice.jpg)
 
 So why wait? Let's get started now - click, scroll or swipe and make a commitment! It's never been easier! 
+
+.
+.
+.
+**Happy April Fool's Day!!**
