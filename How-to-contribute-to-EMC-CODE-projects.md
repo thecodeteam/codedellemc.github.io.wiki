@@ -26,7 +26,9 @@ the project, by sending an email to [emccode@emc.com](mailto:emccode@emc.com). T
 * Details on any EMC products that might be involved in the project
 * Planned Licensing Model 
 
-Contributor will provide a license file or place into a header language that identifies the license and the fact the contribution is being provided under the DCO. 
+Contributor will provide a license file or place into a header language that identifies the license and the fact the contribution is being provided under the DCO ("Developer Certificate of Origin" http://elinux.org/Developer_Certificate_Of_Origin). 
+
+Also see [Governance and Contributions](https://github.com/emccode/emccode.github.io/wiki/EMC-CODE-Governance-and-Contributing-Guidelines)
 
 ### Stage 1 – Open Development
 We encourage open development and collaboration using Github.com and 
@@ -64,6 +66,7 @@ For example, if one is going to contribute code under the DCO + MIT, the code co
 Copyright (c) [Year], [Company Name (e.g., EMC Corporation)]
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:  The above copyright notice and this permission notice shall be included in  all copies or substantial portions of the Software.
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 This code is provided under the Developer Certificate of Origin- [Insert Name], [Date (e.g., 1/1/15]”
 Projects linked to by EMC CODE should license their project code under a license that is recognized by the Open Source Initiative as compliant with the Open Source definition. 
 In addition to identifying an open source license in the documentation, all Git Commit messages associated with a contribution must identify the type of contribution (i.e., Scripting, Tool Creation/ Enhancement, or Other).
