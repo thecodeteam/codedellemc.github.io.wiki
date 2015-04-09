@@ -1,4 +1,6 @@
-All contributions not destined for an existing open source project, shall be made under the Developer Certification of Origin (“DCO”) (see generally http://elinux.org/Developer_Certificate_Of_Origin) which is reproduced below.  Specifically, the license file or header file for the contribution should contain the following tag information signifying use of the DCO- “This code is provided under the Developer Certificate of Origin- [Insert Name], [Date (e.g., 1/1/15)]”
+All contributions not destined for an existing open source project, shall be made under the Developer Certification of Origin (“DCO”) (see generally http://elinux.org/Developer_Certificate_Of_Origin) which is reproduced below.  Specifically, the license file or header file for the contribution should contain the following tag information signifying use of the DCO:
+
+“This code is provided under the Developer Certificate of Origin- [Insert Name], [Date (e.g., 1/1/15)]”
 
 ***
 
