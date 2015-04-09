@@ -3,6 +3,7 @@ All contributions not destined for an existing open source project, shall be mad
 ***
 
 Developer's Certificate of Origin 1.1
+
 By making a contribution to this project, I certify that:
 
 (a) The contribution was created in whole or in part by me and I have the right to submit it under the open source license indicated in the file; or
