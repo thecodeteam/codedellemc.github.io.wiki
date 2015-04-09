@@ -1,6 +1,9 @@
 The default license for EMC Code projects is the MIT license (http://en.wikipedia.org/wiki/MIT_License) which is reproduced below.  “Default” means this is the license you should use if your contribution is not destined (or associated) for an existing open source project with its own licensing regime (e.g., if the contribution is for OpenStack or Hadoop, then the contribution should be licensed under Apache 2.0).  Contributions not destined for an existing open source project that are licensed under an open source license other than MIT will be asked to be relicensed under MIT. In certain cases the BSD 2 or 3 clause license may be used in lieu of MIT.
 
 
+***
+
+
 The MIT License (MIT)
 
 Copyright (c) [Year], [Company Name (e.g., EMC Corporation)] 
