@@ -4,7 +4,7 @@ EMC CODE is a community-based program run for the purpose of  enhancing and enga
 
 The EMC CODE Maintainers have the final say on what contributions are accepted or not. That said, the EMC CODE Maintainers are open to hearing your thoughts on what should and should not be part of EMC CODE projects and [DevHigh5 contributions](https://github.com/emccode/emccode.github.io/wiki/DevHigh5-Program-Overview-and-FAQ).  Please share your thoughts or contribution ideas in the following ways:
 
-## NEW PROJECTS:
+## New Projects:
 Proposals for new projects to be hosted on EMC Code should be sent to [emccode@emc.com](mailto:emccode@emc.com). 
 
 Contributions to EMC CODE can be done in many ways, and are defined by the following sets of standards for anyone wanting to contribute.
@@ -40,8 +40,8 @@ Code Description: Awesome storage/networking/compute functionality that benefits
 
 Code Location: ```https://github.com/<yourname>/<yourrepo>```
 
-## EMC CODE "GITHUB ISSUES":
+## EMC CODE's use of GitHub Issues:
 Only use the GITHUB ISSUES feature to report bugs for existing projects. PLEASE DO NOT POST GENERAL QUESTIONS that are not about bugs or suspected bugs in the GitHub issues system. We'll be very happy to help you and provide all the support in the EMC CODE Google Group: https://groups.google.com/forum/#!categories/emccode-users or #emccode IRC channel. 
 
-## OTHER ISSUES:
+## Other Issues:
 All other questions regarding an existing EMC CODE projects should be socialized with the EMC CODE community via the EMC CODE Google Group: https://groups.google.com/forum/#!categories/emccode-users, or #emccode IRC channel.
