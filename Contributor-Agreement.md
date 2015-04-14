@@ -1,6 +1,6 @@
-All contributions not destined for an existing open source project, shall be made under the Developer Certification of Origin (“DCO”) (see generally http://elinux.org/Developer_Certificate_Of_Origin) which is reproduced below.  Specifically, the license file or header file for the contribution should contain the following tag information signifying use of the DCO:
+All contributions shall be made under the Developer Certification of Origin (“DCO”) (see http://elinux.org/Developer_Certificate_Of_Origin) which is reproduced below.  Specifically, the Git commit message for the contribution should contain the following tag information signifying use of the DCO:
 
-“This code is provided under the Developer Certificate of Origin- [Insert Name], [Date (e.g., 1/1/15)]”
+“Signed-off-by <Your Name> <youremail@company.com>”
 
 ***
 
@@ -14,4 +14,4 @@ By making a contribution to this project, I certify that:
 
 (c) The contribution was provided directly to me by some other person who certified (a), (b) or (c) and I have not modified it.
 
-(d) I understand and agree that this project and the contribution are public and that a record of the contribution (including all personal information I submit with it, including my sign-off) is maintained indefinitely and may be redistributed consistent with this project or the open source license(s) involved.”
+(d) I understand and agree that this project and the contribution are public and that a record of the contribution (including all personal information I submit with it, including my sign-off) is maintained indefinitely and may be redistributed consistent with this project or the open source license(s) involved.
