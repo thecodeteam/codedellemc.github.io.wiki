@@ -1,6 +1,6 @@
 ## Governance and Contributing
 
-EMC CODE is a community-based program run for the benefit of the open source community generally through facilitating contributions to multiple open source projects, but which also has a focus on certain open source projects that benefit EMC in particular.  As we are only starting out as a program we do not have a formal governance process, suffices to say there is the following structure:
+EMC CODE is a community-based program run for the purpose of  enhancing and engaging open source communities. Activities are focused on facilitating and mentoring contributions to open source projects while also having a focus on certain open source technologies that align to EMC areas of interest.  As we are only starting out as a program we do not have a formal governance process, suffices to say there is the following structure:
 
 The EMC CODE Maintainers have the final say on what contributions are accepted or not. That said, the EMC CODE Maintainers are open to hearing your thoughts on what should and should not be part of EMC CODE projects and [DevHigh5 contributions](https://github.com/emccode/emccode.github.io/wiki/DevHigh5-Program-Overview-and-FAQ).  Please share your thoughts or contribution ideas in the following ways:
 
