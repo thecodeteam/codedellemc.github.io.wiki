@@ -33,9 +33,12 @@ Requires a detailed writeup and need to to go through standard EMC Legal formal 
 
 ##### Basic Writeup Guide
 Name: Your Name
+
 Email: yourname@yourcompany.com
+
 Code Description: Awesome storage/networking/compute functionality that benefits users because of reasons.
-Code Location: https://github.com/<yourname>/<yourrepo>
+
+Code Location: ```https://github.com/<yourname>/<yourrepo>```
 
 ## EMC CODE "GITHUB ISSUES":
 Only use the GITHUB ISSUES feature to report bugs for existing projects. PLEASE DO NOT POST GENERAL QUESTIONS that are not about bugs or suspected bugs in the GitHub issues system. We'll be very happy to help you and provide all the support in the EMC CODE Google Group: https://groups.google.com/forum/#!categories/emccode-users or #emccode IRC channel. 
