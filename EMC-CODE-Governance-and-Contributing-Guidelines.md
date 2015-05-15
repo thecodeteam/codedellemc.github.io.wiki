@@ -43,7 +43,7 @@ Relevant EMC Product: All the storage
 Send the writeup to open.source.contributions@emc.com and CC emccode@emc.com.
 
 ## EMC {code}'s use of GitHub issues:
-Only use the GitHub issues feature to report bugs for existing projects. *Please do not post general questions* that are not about bugs or suspected bugs in the GitHub issues system. We'll be very happy to help you and provide all the support in the #emccode IRC channel on FreeNode.
+Only use the GitHub issues feature to report bugs for existing projects. **Please do not post general questions** that are not about bugs or suspected bugs in the GitHub issues system. We'll be very happy to help you and provide all the support in the #emccode IRC channel on FreeNode.
 
 ## Other Issues:
 All other questions regarding an existing EMC {code} projects should be socialized with the EMC {code} community via the #emccode IRC channel on FreeNode.
