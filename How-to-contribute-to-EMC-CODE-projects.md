@@ -27,7 +27,7 @@ the project, by sending an email to [emccode@emc.com](mailto:emccode@emc.com). T
 
 All contributors shall follow the Contributor Agreement guidelines [provided here](https://github.com/emccode/emccode.github.io/wiki/Contributor-Agreement).
 
-Also see [Governance and Contributions](https://github.com/emccode/emccode.github.io/wiki/EMC-%7Bcode%7D-Governance-and-Contributing-Guidelines)
+Also see [Governance and Contributions](https://github.com/emccode/emccode.github.io/wiki/EMC-CODE-Governance-and-Contributing-Guidelines)
 
 ### Stage 1 – Open Development
 We encourage open development and collaboration using Github.com and 
