@@ -13,7 +13,7 @@ Contributions to EMC {code} can be done in many ways, and are defined by the fol
 No EMC review except from the Maintainers needed.
 
 ### Script
-Projects using methods of leveraging published APIs or other methods of communications, no EMC review except from the Maintainers needed. Examples of this could be a Python script, Puppet module, Chef recipe etc.
+Projects using methods of leveraging published APIs or other methods of communications, examples of this could be a Python script, Puppet module, Chef recipe etc. No EMC review except from the Maintainers needed.
 
 ### Bugfix
 Fixing a bug in a public project, including but not limited to contributions such as fixes for incompatibilities, additions to the code base that increases the functionality of the code, and rework of code that increases the efficiency. This is usually a contribution to an existing project and not a new project. No EMC review except from the Maintainers needed.
