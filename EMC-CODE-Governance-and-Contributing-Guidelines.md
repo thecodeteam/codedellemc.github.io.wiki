@@ -27,7 +27,7 @@ New projects that do not fall into the above descriptions, should not be a produ
 Large enhancements and major additions of new features to prolific public projects such as OpenStack, Hadoop and Docker.
 Requires a basic writeup according to the below "Basic Writeup Guide" and need to to go through standard EMC formal review as defined here: https://inside.emc.com/docs/DOC-106365
 
-#### New Project (EMC IP) or Other
+### New Project (EMC IP) or Other
 Open sourcing of larger EMC projects or products, or if it doesn't fit any of the above descriptions.
 Requires a detailed writeup and need to to go through standard EMC formal review as defined here: https://inside.emc.com/docs/DOC-106365
 
