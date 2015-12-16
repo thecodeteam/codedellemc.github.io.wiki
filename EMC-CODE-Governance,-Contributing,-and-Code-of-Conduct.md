@@ -49,14 +49,5 @@ Only use the GitHub issues feature to report bugs for existing projects. **Pleas
 All other questions regarding an existing EMC {code} projects should be socialized with the EMC {code} community via the [CodeCommunity](http://community.emccode.com/) team on Slack.
 
 # Code of Conduct
-As contributors and maintainers to EMC {code}, we pledge to respect everyone who contributes by posting issues, updating documentation, submitting pull requests, providing feedback in comments, and any other activities.
 
-Communication through any of EMC {code} channels (GitHub, IRC, mailing lists, Google+, Twitter, Slack, etc.) must be constructive and never resort to personal attacks, trolling, public or private harassment, insults, or other unprofessional conduct.
-
-We promise to extend courtesy and respect to everyone involved in this project regardless of gender, gender identity, sexual orientation, disability, age, race, ethnicity, religion, or level of experience. We expect anyone contributing to the Angular project to do the same.
-
-Submitted work for the DevHigh5 program must be original. If you wish to contribute to an existing project, please take the proper steps of forking a repository, creating a new branch, committing changes, and submitting pull requests. 
-
-If any member of the community violates this code of conduct, the owners of the EMC {code} GitHub Team may take action, removing issues, comments, and PRs or blocking accounts as deemed appropriate.
-
-If you are subject to or witness unacceptable behavior, or have any other concerns, please email us at emccode@emc.com.
+Please find our [Code of Conduct here](https://github.com/emccode/community/blob/master/code-of-conduct.md)
