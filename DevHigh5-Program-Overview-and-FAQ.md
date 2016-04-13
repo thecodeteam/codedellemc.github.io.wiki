@@ -44,7 +44,7 @@ Not a problem. While we believe that growing those coding skills will help your 
 - Try out the code/tools/scripts/samples – feedback is valuable. Use it as a reason to experiment with [learning about Git and Github](https://try.github.io/levels/1/challenges/1). 
 - Make a video of you using the code – great way to share your knowledge with a broad audience. Send the link in a tweet to [@emccode](https://twitter.com/emccode). 
 - Write a blog about your experience with things on EMC {code}. Send the link in a tweet to [@emccode](https://twitter.com/emccode). 
-- Include something about EMC CODE in a presentation to get people excited about the opportunities to contribute. 
+- Include something about EMC {code} in a presentation to get people excited about the opportunities to contribute. 
 - Tell a friend about EMC {code}, and follow [@emccode](https://twitter.com/emccode) so you can keep up with what's new.
  
 How can I ask questions or get more details?
