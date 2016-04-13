@@ -18,7 +18,7 @@ The process involves just 5 simple steps, with expanded details provided [here](
 2. Documentation
 3. Open Testing
 4. Verify EMC Requirements
-5. Deploy to EMC CODE on GitHub
+5. Deploy to EMC {code} on GitHub
  
 Has anyone contributed yet?
 ---------------------------
