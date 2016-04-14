@@ -1,4 +1,4 @@
-The default license for EMC CODE projects is the MIT license (http://en.wikipedia.org/wiki/MIT_License) which is reproduced below.  “Default” means that this is the license you should use for your contribution. In certain cases the BSD 2 or 3 clause license may be used in lieu of MIT.
+The default license for EMC {code} projects is the MIT license (http://en.wikipedia.org/wiki/MIT_License) which is reproduced below.  “Default” means that this is the license you should use for your contribution. In certain cases the BSD 2 or 3 clause license may be used in lieu of MIT.
 
 
 ***
