@@ -36,11 +36,11 @@ Create a fork of the project into your own reposity. Make all your necessary cha
 
 Licensing
 ---------
-**EMC CODE does not provide legal guidance on which open source license should be used in projects. We do expect that all projects and contributions will have a valid open source license within the repo/project, or align to the appropriate license for the project/contribution.** The default license used for EMC {code} Projects is the [MIT License](http://emccode.github.io/sampledocs/LICENSE "LICENSE").
+**{code} does not provide legal guidance on which open source license should be used in projects. We do expect that all projects and contributions will have a valid open source license within the repo/project, or align to the appropriate license for the project/contribution.** The default license used for {code} Projects is the [MIT License](http://codedellemc.com/sampledocs/LICENSE "LICENSE").
 
 *Your Project Name* is freely distributed under the [MIT License](http://emccode.github.io/sampledocs/LICENSE "LICENSE"). See LICENSE for details.
 
 
 Support
 -------
-Please file bugs and issues on the Github issues page for this project. This is to help keep track and document everything related to this repo. For general discussions and further support you can join the [EMC {code} Community slack channel](http://community.emccode.com/). Lastly, for questions asked on [Stackoverflow.com](https://stackoverflow.com) please tag them with **EMC**. The code and documentation are released with no warranties or SLAs and are intended to be supported through a community driven process.
+Please file bugs and issues on the Github issues page for this project. This is to help keep track and document everything related to this repo. For general discussions and further support you can join the [{code} Community slack channel](http://community.codedellemc.com/). Lastly, for questions asked on [Stackoverflow.com](https://stackoverflow.com) please tag them with **EMC**. The code and documentation are released with no warranties or SLAs and are intended to be supported through a community driven process.
