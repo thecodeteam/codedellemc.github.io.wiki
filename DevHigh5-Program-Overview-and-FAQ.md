@@ -12,7 +12,7 @@ Who can contribute?
  
 How can you contribute?
 -----------------------
-The process involves just 5 simple steps, with expanded details provided [here](https://github.com/codedellemc/codedellemc.github.io/wiki/How-to-contribute-to-EMC-CODE-projects).
+The process involves just 5 simple steps, with expanded details provided [here](https://github.com/codedellemc/codedellemc.github.io/wiki/How-to-contribute-to-%7Bcode%7D-and-add-your-project).
 
 1. Open Development
 2. Documentation
