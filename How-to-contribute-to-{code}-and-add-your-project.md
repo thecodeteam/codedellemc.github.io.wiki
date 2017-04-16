@@ -16,7 +16,7 @@ the project, by sending an email to [codedellemc@dell.com](mailto:codedellemc@de
 
 All contributors shall follow the Contributor Agreement guidelines [provided here](https://github.com/codedellemc/codedellemc.github.io/wiki/Contributor-Agreement).
 
-Also see [Governance and Contributions](https://github.com/codedellemc/codedellemc.github.io/wiki/EMC-CODE-Governance,-Contributing,-and-Code-of-Conduct)
+Also see [Governance and Contributions](https://github.com/codedellemc/codedellemc.github.io/wiki/%7Bcode%7D-Governance,-Contributing,-and-Code-of-Conduct)
 
 ### Stage 1 – Open Development
 We encourage open development and collaboration using Github.com and personal repositories. The use of Github repos helps emphasize good coding, establishing the baseline for how to maintain published code moving forward, and ensure the contents of a project are not sensitive ahead of time.
