@@ -30,7 +30,7 @@ Is the documentation in Markdown format?  Is it organized in a meaningful way? I
 
 Please use [Sample README.md](https://github.com/codedellemc/codedellemc.github.io/wiki/Sample-README.md) as a skeleton for your project.
 
-All contributions should be licensed under the MIT license.  Lieu of the MIT license, you may use the BSD 2 or 3 clause license as [outlined here](https://github.com/codedellemc/codedellemc.github.io/wiki/EMC-CODE-License-Information)
+All contributions should be licensed under the MIT license.  Lieu of the MIT license, you may use the BSD 2 or 3 clause license as [outlined here](https://github.com/codedellemc/codedellemc.github.io/wiki/%7Bcode%7D-License-Information)
  
 Projects linked to by EMC CODE should license their project code under a license that is recognized by the Open Source Initiative as compliant with the Open Source definition. 
 
