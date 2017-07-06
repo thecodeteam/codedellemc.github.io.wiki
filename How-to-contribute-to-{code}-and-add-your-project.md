@@ -1,6 +1,6 @@
 ## What are we looking for in {code} projects?
 ------------------------------------------------
-The {code} by Dell EMC(tm) team is looking for projects that maximize the presence in the open-source world while solving problems with Dell, EMC and non-EMC technology. Projects that include elements that can be contributed to relevant non-EMC open source technologies AND solve customer problems are a big plus, but individually both are important. Scripts that are small and concise that solve customer problems are also a big plus. **We are looking for innovative approaches to solving problems!**
+The {code} by Dell EMC(tm) team is looking for projects that maximize the presence in the open-source world while solving problems with Dell, Dell EMC and non-EMC technology. Projects that include elements that can be contributed to relevant non-Dell EMC open source technologies AND solve customer problems are a big plus, but individually both are important. Scripts that are small and concise that solve customer problems are also a big plus. **We are looking for innovative approaches to solving problems!**
 
 {code} will be cautious of things that obscure value to the open-source community. These can include large scope endeavors that are poorly documented and contain redundant or rewrites of existing open-source code.
 
@@ -12,7 +12,7 @@ the project, by sending an email to [code@dell.com](mailto:code@dell.com). This 
 * Description and Overview of the Project
 * Have you reviewed the [DevHigh5 checklist](https://github.com/codedellemc/codedellemc.github.io/wiki/DevHigh5-Program-Overview-and-FAQ)?
 * Links to existing repos or other documents
-* Details on any EMC products that might be involved in the project
+* Details on any Dell EMC products that might be involved in the project
 
 All contributors shall follow the Contributor Agreement guidelines [provided here](https://github.com/codedellemc/codedellemc.github.io/wiki/Contributor-Agreement).
 
@@ -32,7 +32,7 @@ Please use [Sample README.md](https://github.com/codedellemc/codedellemc.github.
 
 All contributions should be licensed under the MIT license.  Lieu of the MIT license, you may use the BSD 2 or 3 clause license as [outlined here](https://github.com/codedellemc/codedellemc.github.io/wiki/%7Bcode%7D-License-Information)
  
-Projects linked to by EMC CODE should license their project code under a license that is recognized by the Open Source Initiative as compliant with the Open Source definition. 
+Projects linked to by {code} by Dell EMC should license their project code under a license that is recognized by the Open Source Initiative as compliant with the Open Source definition. 
 
 ### Step 3 – Open Testing
 It will be important to ensure that the code has been tested against many situations and limitations are well known before it is published to {code}. Having the code successfully used already is a big plus in terms of ensuring this step is satisfied.  If code is continually being updated during a testing period, ensure branching is being used or the latest commit is the desired test candidate.
