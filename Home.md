@@ -1,6 +1,6 @@
 Welcome!
 
-Want to learn how to contribute to EMC CODE?
+Want to learn how to contribute to {code} by Dell EMC?
 
 [Read about the DevHigh5 program](https://github.com/codedellemc/codedellemc.github.io/wiki/DevHigh5-Program-Overview-and-FAQ)
 
