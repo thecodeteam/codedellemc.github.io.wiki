@@ -30,7 +30,7 @@ There are lots of great reasons to contribute:
 - The personal satisfaction of developing software that can help solve problems.
 - Recognition by the community for your contributions.
 - Engagement with other community members to solve other challenges and learn new technologies.
-- Recognition by the {code} team for your contributions – some cool EMC {code} swag
+- Recognition by the {code} team for your contributions – some cool {code} swag
 - Potentially helping customers and partners by augmenting the Dell Technologies they deploy and operate
  
 Who supports the projects?
