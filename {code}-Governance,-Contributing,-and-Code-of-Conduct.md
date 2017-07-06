@@ -40,7 +40,7 @@ Code Description: Awesome storage/networking/compute functionality that benefits
 
 Relevant Dell Technologies Product: All the storage
 
-Send the writeup to open.source.contributions@emc.com and CC [codedellemc@dell.com](mailto:codedellemc@dell.com).
+Send the writeup to open.source.contributions@emc.com and CC [code@dell.com](mailto:code@dell.com).
 
 ## {code}'s use of GitHub issues:
 Only use the GitHub issues feature to report bugs for existing projects. **Please do not post general questions** that are not about bugs or suspected bugs in the GitHub issues system. We'll be very happy to help you and provide all the support in the [CodeCommunity](http://community.codedellemc.com/) team on Slack.
