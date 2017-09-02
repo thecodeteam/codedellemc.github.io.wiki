@@ -1,14 +1,14 @@
 Overview:
 ---------
-DevHigh5 is a program from {code} by Dell EMC(tm) to recognize both Internal (Dell Technologies Employees) and External developers that want to contribute code and projects that can help the broader communities to better use modern technology with Dell and EMC technology. The program is intended to recognize contributors, and make the process of contributing simple.
+DevHigh5 is a program from {code} to support developers who want to contribute code, projects, or other ideas to the broader open source community. The program is designed to support everyone from a single contributor, to a project produced by a large development team inside of a business unit.
  
 Why is Dell Technologies doing this?
 ----------------------
-The technology world is rapidly changing, and open-source software is playing a significant role in that change. Dell Technologies believes in open source software. {code} is here to share and collaborate with developers worldwide. Our mantra is: CODE OPEN, DEPLOY EVERYWHERE.
+The technology world is rapidly changing, and open-source software is playing a significant role in that change. Internally we realized that there is a wealth of development done by passionate individuals and development teams who want to take their projects to the community, but do not know where to start. DevHigh5 was created to support and guide these efforts.
  
 Who can contribute?
 -------------------
-{code} is interested in anyone (Internal, Partners or any developers in open-software communities) that wants to contribute code to better use modern technology with Dell Technologies. We'd also love to work with existing (or future) Dell Technology customers to highlight their projects.
+Though the vast number of projects have been produce and contributed from inside Dell Technologies, {code} is interested in anyone (Internal, Partners or any developers in open-software communities) that wants to contribute. We also love to work with existing (or future) Dell Technology customers to highlight and support their projects.
  
 How can you contribute?
 -----------------------
@@ -22,7 +22,7 @@ The process involves just 5 simple steps, with expanded details provided [here](
  
 Has anyone contributed yet?
 ---------------------------
-Yes, a number of projects have been contributed by Dell Technologies employees and external developers. Just click on the #DevHigh5 tag on the [{code} Github](http://codedellemc.com) page to see all the projects.
+Yes, a significant number of projects have been contributed Just click on the #DevHigh5 tag on the [{code} Github](http://codedellemc.com) page to see all the projects.
  
 What's in it for contributors?
 ------------------------------
