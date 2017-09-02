@@ -1,11 +1,27 @@
-## What are we looking for in {code} projects?
-------------------------------------------------
-The {code} by Dell EMC(tm) team is looking for projects that maximize the presence in the open-source world while solving problems with Dell, Dell EMC and non-EMC technology. Projects that include elements that can be contributed to relevant non-Dell EMC open source technologies AND solve customer problems are a big plus, but individually both are important. Scripts that are small and concise that solve customer problems are also a big plus. **We are looking for innovative approaches to solving problems!**
+## What are we looking for in {code} projects? ##
+
+The {code} team is looking for projects that maximize the presence in the open-source world while solving problems. Projects that include elements that can be contributed to relevant non-Dell EMC open source technologies AND solve customer problems are a big plus, but individually both are important.
+
+---
+## The three tenants of effective Open Source ##
 
 {code} will be cautious of things that obscure value to the open-source community. These can include large scope endeavors that are poorly documented and contain redundant or rewrites of existing open-source code.
 
-{code} believes in the mantra of **“CODE OPEN, DEPLOY EVERYWHERE”**. If it’s not on Github, it doesn’t exist. Certain minimalistic formatting is also required. 
+Projects are guided and ultimately selected if they adhere to three key principals:
 
+### Acting in the best interest of the community ###
+
+If a project is going to be accepted positively by the community it must solve an actual problem. While this may seem obvious, its important to consider situations where projects are pushed to be open sourced for the wrong reasons.
+
+### Transparency ###
+
+Projects must be fully transparent in their intentions and directions. For example, we do not support projects that do not operate in the open. There should be no hidden internal code repositories, bug tracking systems, or private roadmaps. All of these sorts of processes should be done in the open, and we believe leveraging GitHub for these tasks forms a good model for effectively communicating to the community.
+
+### Consume-ability ###
+
+The projects must be shared and published in a way that makes then usable by a broad set of people. For example, if you publish source code, but fail to also publish documentation and a process to compile and execute that code, its not broadly consumable. Projects should have everything needed to effectively consume value from it, including documentation, compilation, and configuration information.
+
+## The Process ##
 Before starting the process, it’s best to engage the {code} team about 
 the project, by sending an email to [code@dell.com](mailto:code@dell.com). This email should include the following information:
 * Name and Contact Information
