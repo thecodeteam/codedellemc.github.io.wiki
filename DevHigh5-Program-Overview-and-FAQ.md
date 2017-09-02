@@ -49,4 +49,4 @@ Not a problem. While we believe that growing those coding skills will help your 
  
 How can I ask questions or get more details?
 --------------------------------------------
-All the links you need are included on the [{code} GitHub page](https://codedellemc), or you can always send an email to code@dell.com.
+All the links you need are included on the [{code} GitHub page](https://codedellemc), or you can always send an email to code@dell.com, or join us on Slack in the [{code} community](http://community.codedellemc.com).
