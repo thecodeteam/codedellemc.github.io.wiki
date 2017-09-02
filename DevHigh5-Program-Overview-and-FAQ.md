@@ -8,7 +8,7 @@ The technology world is rapidly changing, and open-source software is playing a 
  
 Who can contribute?
 -------------------
-Though the vast number of projects have been produce and contributed from inside Dell Technologies, {code} is interested in anyone (Internal, Partners or any developers in open-software communities) that wants to contribute. We also love to work with existing (or future) Dell Technology customers to highlight and support their projects.
+Though the vast number of projects have been produce and contributed from inside Dell Technologies, {code} is interested in anyone (Internal, Customers, Partners or any developers in open-software communities) that wants to contribute.
  
 How can you contribute?
 -----------------------
