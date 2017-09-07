@@ -22,7 +22,7 @@ The process involves just 5 simple steps, with expanded details provided [here](
  
 Has anyone contributed yet?
 ---------------------------
-Yes, a significant number of projects have been contributed Just click on the #DevHigh5 tag on the [{code} Github](http://codedellemc.com) page to see all the projects.
+Yes, a significant number of projects have been contributed Just click on the #DevHigh5 tag on the [{code} GitHub](http://codedellemc.com) page to see all the projects.
  
 What's in it for contributors?
 ------------------------------
