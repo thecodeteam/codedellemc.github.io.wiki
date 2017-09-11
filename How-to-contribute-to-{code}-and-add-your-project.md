@@ -11,7 +11,7 @@ Projects are guided and ultimately selected if they adhere to three key principa
 
 ### Acting in the best interest of the community ###
 
-If a project is going to be accepted positively by the community it must solve an actual problem. While this may seem obvious, its important to consider situations where projects are pushed to be open sourced for the wrong reasons.
+If a project is going to be accepted positively by the community it must solve an actual problem. While this may seem obvious, it's important to consider situations where projects are pushed to be open sourced for the wrong reasons.
 
 ### Transparency ###
 
