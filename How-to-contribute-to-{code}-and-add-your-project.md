@@ -19,7 +19,7 @@ Projects must be fully transparent in their intentions and directions. For examp
 
 ### Consume-ability ###
 
-The projects must be shared and published in a way that makes then usable by a broad set of people. For example, if you publish source code, but fail to also publish documentation and a process to compile and execute that code, its not broadly consumable. Projects should have everything needed to effectively consume value from it, including documentation, compilation, and configuration information.
+The projects must be shared and published in a way that makes then usable by a broad set of people. For example, if you publish source code, but fail to also publish documentation and a process to compile and execute that code, it's not broadly consumable. Projects should have everything needed to effectively consume value from it, including documentation, compilation, and configuration information.
 
 ## The Process ##
 Before starting the process, it’s best to engage the {code} team about 
@@ -48,7 +48,7 @@ Please use [Sample README.md](https://github.com/codedellemc/codedellemc.github.
 
 All contributions should be licensed under the MIT license.  Lieu of the MIT license, you may use the BSD 2 or 3 clause license as [outlined here](https://github.com/codedellemc/codedellemc.github.io/wiki/%7Bcode%7D-License-Information)
  
-Projects linked to by {code} by Dell EMC should license their project code under a license that is recognized by the Open Source Initiative as compliant with the Open Source definition. 
+Projects linked to by {code} should license their project code under a license that is recognized by the Open Source Initiative as compliant with the Open Source definition. 
 
 ### Step 3 – Open Testing
 It will be important to ensure that the code has been tested against many situations and limitations are well known before it is published to {code}. Having the code successfully used already is a big plus in terms of ensuring this step is satisfied.  If code is continually being updated during a testing period, ensure branching is being used or the latest commit is the desired test candidate.
