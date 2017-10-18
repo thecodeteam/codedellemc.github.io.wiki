@@ -3,7 +3,7 @@
 The {code} team is looking for projects that maximize the presence in the open-source world while solving problems. Projects that include elements that can be contributed to relevant non-Dell EMC open source technologies AND solve customer problems are a big plus, but individually both are important.
 
 ---
-## The three tenants of effective Open Source ##
+## The three tenets of effective Open Source ##
 
 {code} will be cautious of things that obscure value to the open-source community. These can include large scope endeavors that are poorly documented and contain redundant or rewrites of existing open-source code.
 
