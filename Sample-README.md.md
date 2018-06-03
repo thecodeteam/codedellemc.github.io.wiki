@@ -4,7 +4,7 @@ React app to display data to the user about bookings, itineraries, and other imp
 ## installation
 This project is using node version 8. **If node version 8 is running on your machine please skip the next step**.
 
-* install nvm
+1. install nvm
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
 
 Or
@@ -16,12 +16,15 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
 
-* At the root folder run
+2.  At the root folder run
 ./install.sh
+This shell script will install node version 8, the rquired npms, build and the webpack dev server
 
-Or at the terminal run
+**Or at the terminal run**
 
+### If node 8 not installed
 nvm install 8 &&
+### Then
 nvm use 8 &&
 npm i &&
 npm run build &&
@@ -29,3 +32,7 @@ npm run start-dev
 
 npm run build will run webpack and create bundle.js at dist/ directory
 runs webpack-dev-server and serve to localhost:8080
+
+## Running unit tests
+The project is using Jest, enzyme and enzyme-to-json to creat snapshots
+At the terminal run npm run test
