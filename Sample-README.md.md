@@ -19,7 +19,7 @@ export NVM_DIR="$HOME/.nvm"
 
 2.  At the root folder run
 ./install.sh
-This shell script will install node version 8, the rquired npms, build and the webpack dev server
+This shell script will install node version 8, the rquired npms, run the build and the webpack dev server
 
 **Or at the terminal run**
 
