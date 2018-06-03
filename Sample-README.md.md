@@ -53,10 +53,10 @@ During the normal development
 
 > To run the test with watch mode run `npm run test -- --watch`
 
-### Or
+### Or you can skip all the above and.
 2.  At the root folder run
 ./install.sh
 
-`This shell script will install node version 8, the rquired npms, run the build and the webpack dev server`
+`This shell script will install node version 8, the rquired npms, run the build`
 
 `npm run start-dev runs webpack-dev-server and serve to localhost:8080`
