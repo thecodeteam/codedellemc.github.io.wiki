@@ -45,10 +45,10 @@ npm install
 During the normal development
 
 ##### Local execution
-* `npm run start-dev` Build the fron end and rebuild on every change
+* `npm run start-dev` Build the front end and rebuild on every change
 
 ##### Testing
-* `npm run test` Run the fron end tests
+* `npm run test` Run the front end tests
 
 > To run the test with watch mode run `npm run test -- --watch`
 
