@@ -13,7 +13,7 @@ Create react components to view the data for the user with a front-end, to view 
 * Babel `ECMA6 compiling`
 
 ## Breaking down the wireframe into components
-* Layout component that contains all sub components `Create top level component to render all sub components``
+* Layout component that contains all sub components `Create top level component to render all sub components`
 * Top section has 4 components that displays small image, title and description `Create reusable component and sample data and use it to display all` 
 * The next section is the line chart controllers that fetch data with different date ranges `Create a component contains these controllers`
 * The next section is line chart displaying data to the user `Create a component and sample data and use it to build the line chart component`
