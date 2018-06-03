@@ -19,4 +19,4 @@ Create react components to view the data for the user with a front-end, to view 
 * The next section is line chart displaying data to the user `Create a component and sample data and use it to build the line chart component`
 * The next section contains 2 sections Bar chart and Doughnut charts
    1. Bar chart `Create sample data and use it to build the bar chart`
-   2. Doughnuts contains 3 charts displaying different data `Create reusable component and sample data and use it to display all the 3 parts` 
+   2. Doughnuts contains 3 charts displaying different data `Create component and sample data and use it to display all the 3 parts` 
