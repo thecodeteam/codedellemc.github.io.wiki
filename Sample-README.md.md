@@ -32,7 +32,8 @@ npm run build &&
 npm run start-dev 
 
 npm run build will run webpack and create bundle.js at dist/ directory
-runs webpack-dev-server and serve to localhost:8080
+
+npm run start-dev runs webpack-dev-server and serve to localhost:8080
 
 ## Running unit tests
 The project is using Jest, enzyme and enzyme-to-json to creat snapshots
