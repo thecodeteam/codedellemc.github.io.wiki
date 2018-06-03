@@ -24,7 +24,8 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
 ------------
-
+2.
+ 
 * `nvm list` - List your installed versions
 * `nvm install 8` - Install (And use) a version
 * `nvm use` - Use the version specified in the project `.nvmrc` file
