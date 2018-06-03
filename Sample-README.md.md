@@ -9,7 +9,7 @@ The project is meant to be run on `Nodejs 8`.
 
 Use NVM to install and manage multiple versions of nodeJS.
 
-**If node version 8 is running on your machine please skip the next step**.
+**If NVM is running on your machine please skip the next step**.
 
 1. install nvm
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh | bash
