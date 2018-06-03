@@ -52,14 +52,10 @@ During the normal development
 
 > To run the test with watch mode run `npm run test -- --watch`
 
-### Or 
+### Or
 2.  At the root folder run
 ./install.sh
-This shell script will install node version 8, the rquired npms, run the build and the webpack dev server
 
-npm run build will run webpack and create bundle.js at dist/ directory
+`This shell script will install node version 8, the rquired npms, run the build and the webpack dev server`
 
-npm run start-dev runs webpack-dev-server and serve to localhost:8080
-
-## Tests
-The project is using Jest, enzyme and enzyme-to-json to creat snapshots
+`npm run start-dev runs webpack-dev-server and serve to localhost:8080`
